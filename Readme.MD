@@ -15,7 +15,7 @@ Built for the [Hermes Agent Challenge](https://dev.to/challenges/hermes).
 
 ## Demo
 
-https://dev.to/nnoromiv/i-built-a-job-match-agent-with-hermes-agent-and-it-texts-me-the-results-on-whatsapp
+https://dev.to/nnoromiv/i-built-a-job-match-agent-with-hermes-agent-and-it-texts-me-the-results-on-whatsapp-281o
 
 ---
 
